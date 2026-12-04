@@ -109,7 +109,7 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
   height: auto;
   object-fit: contain;
   filter: saturate(.77) drop-shadow(0 16px 16px #0e150d99);
-  transform: rotate(-15deg) scale(.92);
+  transform: scale(.92);
 }
 .game { --active: var(--moth); min-width: 0; grid-column: 8 / span 5; }
 .game[data-active="ember"] { --active: var(--ember); }
@@ -275,7 +275,7 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
   .specimen::after { width: min(61%, 310px, 78cqh); }
 }
 @media (max-width: 1023px) {
-  .wrap { width: min(100% - 56px, 880px); }
+  .wrap { width: min(100% - 128px, 880px); }
   .introduction { grid-column: 1 / span 6; }
   .game { grid-column: 7 / span 6; }
   h1 { font-size: clamp(58px, 8.4vw, 96px); }
@@ -283,7 +283,7 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
 }
 @media (max-width: 740px) {
   .wrap { width: min(100% - 40px, 448px); }
-  .hero { padding-block: 20px 0; }
+  .hero { padding-block: 20px 12px; }
   .field { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
   .introduction { display: contents; }
   .eyebrow { font-size: 9px; margin-block-end: 10px; }
@@ -292,7 +292,7 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
   h1 em { margin-inline-end: .2em; }
   .lead { font-size: 16px; max-width: 38ch; }
   .game { margin-block-start: 22px; }
-  .artwork { order: 1; margin-block-start: 6px; height: 65px; }
+  .artwork { order: 1; margin-block-start: 6px; height: 60px; }
   .artwork img { width: 65px; }
   .specimen::after { width: 56px; box-shadow: 0 0 0 6px #5d6a4828; }
   .game-top { min-height: 49px; margin-block-end: 13px; gap: 10px; }
