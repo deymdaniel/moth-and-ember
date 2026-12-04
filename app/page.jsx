@@ -16,7 +16,16 @@ export default function Home() {
               <p className="lead hero__lead">Pick a side and pass the screen. Three in a row takes the round.</p>
               <div className="artwork hero__media" data-enter-media data-visual data-moment="cursor-spotlight" data-moment-opts='{"rest":[0.5,0.48],"radius":220,"grid":false}'>
                 <div className="specimen">
-                  <img src="/actias-luna.webp" alt="Hand-colored illustration of a luna moth" width="960" height="882" data-source="Wikimedia Commons" data-subject="luna moth" />
+                  <img
+                    src="/actias-luna.webp"
+                    srcSet="/actias-luna-192.webp 192w, /actias-luna-480.webp 480w, /actias-luna.webp 960w"
+                    sizes="(max-width: 740px) 72px, (max-width: 1279px) 28vw, 390px"
+                    alt="Hand-colored illustration of a luna moth"
+                    width="960"
+                    height="882"
+                    data-source="Wikimedia Commons"
+                    data-subject="luna moth"
+                  />
                 </div>
               </div>
             </div>

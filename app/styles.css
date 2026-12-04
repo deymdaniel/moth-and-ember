@@ -80,6 +80,7 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
   margin-block-start: 9px;
   overflow: hidden;
   --mo-light: #8fa87b1c;
+  container-type: size;
 }
 .specimen { position: relative; isolation: isolate; display: grid; place-items: center; width: 100%; max-width: 510px; height: 100%; justify-self: start; }
 .specimen::before {
@@ -269,6 +270,10 @@ h1 em { color: var(--moth); font-weight: 370; font-style: normal; }
 .rules p { margin-block-start: 12px; color: #c4cec2; }
 .rules .btn { width: 100%; margin-block-start: 22px; }
 
+@media (741px <= width < 1280px) {
+  .artwork img { width: min(72%, 352px, 90cqh); }
+  .specimen::after { width: min(61%, 310px, 78cqh); }
+}
 @media (max-width: 1023px) {
   .wrap { width: min(100% - 56px, 880px); }
   .introduction { grid-column: 1 / span 6; }
