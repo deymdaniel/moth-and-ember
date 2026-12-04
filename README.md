@@ -7,6 +7,8 @@ A local two-player tic-tac-toe game built with React and Next.js. Share one scre
 - Use Tab or the arrow keys to move between squares. Press Enter or Space to place a mark.
 - The game respects reduced motion. No login, backend, or environment variables are needed.
 
+[Play Moth & Ember](https://moth-and-ember.vercel.app)
+
 ## Run locally
 
 Use Node.js 22 or later.
@@ -24,4 +26,4 @@ The luna moth is an adapted public-domain illustration by R. P. Nodder from *The
 
 ## Screenshots
 
-[Desktop](submission/01-desktop.png) · [Winning round](submission/02-winning-round.png) · [Mobile](submission/03-mobile.png)
+[Desktop](submission/01-desktop.png) · [Winning round](submission/02-winning-round.png) · [Mobile](submission/03-mobile.png) · [18-second demo](submission/04-demo.mp4)

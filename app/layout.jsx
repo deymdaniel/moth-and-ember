@@ -8,13 +8,18 @@ const title = "Moth & Ember | Tic-Tac-Toe";
 const description = "A two-player game of tic-tac-toe, played by mothlight and firelight.";
 
 export const metadata = {
+  metadataBase: new URL("https://moth-and-ember.vercel.app"),
+  alternates: { canonical: "/" },
   title,
   description,
   openGraph: {
     title,
     description,
     type: "website",
+    url: "/",
+    images: [{ url: "/share.jpg", width: 1200, height: 630, alt: "Moth & Ember game board showing a winning round" }],
   },
+  twitter: { card: "summary_large_image" },
   icons: { icon: "/moth.svg" },
   other: { "page-type": "software", "site-kind": "gaming" },
 };

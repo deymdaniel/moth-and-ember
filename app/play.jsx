@@ -73,17 +73,16 @@ export default function Game() {
   return (
     <div className="game frame" id="game" tabIndex={-1} data-active={active} data-result={outcome?.winner}>
       <div className="game-top">
-        <div className="turn-mark"><Mark kind={active} /></div>
         <div className="turn-copy" role="status" aria-atomic="true">
-          <h2>{status}</h2>
+          <p className="turn-status">{status} <Mark kind={active} /></p>
           <p>{hint}</p>
         </div>
         <button className="btn btn--ghost help" type="button" onClick={() => dialog.current.showModal()} aria-haspopup="dialog">
-          <span aria-hidden="true">?</span> Rules
+          <span aria-hidden="true" /> See rules
         </button>
       </div>
 
-      <div className="board" role="group" aria-label="3 by 3 tic-tac-toe board">
+      <div className="board frame" role="group" aria-label="3 by 3 tic-tac-toe board">
         {board.map((mark, index) => {
           const [row, col] = axis(index);
           const unavailable = Boolean(mark || outcome);
